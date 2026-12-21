@@ -43,7 +43,7 @@ Genuine signatures were collected under four controlled conditions (NW, SW, HPG,
 
 The full dataset is not in this repository. It is released only for non-commercial academic research and must not be used for any commercial purpose.
 
-To request it, complete the request form: [ACCESS_REQUEST.md](ACCESS_REQUEST.md), and send the filled form to [Jiang_bohan@163.com](mailto:2846512082@qq.com).
+To request the full dataset, complete the [access request form](ACCESS_REQUEST.md) and send it to the paper's corresponding author at their institutional email address, [huangliyan@fjpsc.edu.cn](mailto:huangliyan@fjpsc.edu.cn).
 
 Please include your name, affiliation, and intended use. Recipients agree not to redistribute the data, not to use it commercially, and not to attempt to re-identify participants. Approved requests receive a time-limited download link.
 

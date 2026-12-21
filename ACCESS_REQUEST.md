@@ -2,7 +2,7 @@
 
 The full SigVTA dataset (79 writers, 7,900 signatures) is not included in this repository. It is available only for non-commercial academic research and must not be used for any commercial purpose.
 
-To request it, copy the form below into an email, fill in every field, and send it to [Jiang_bohan@163.com](mailto:2846512082@qq.com) with the subject line `SigVTA access request`.
+Copy the form below into an email and fill in every field. Send it to the paper's corresponding author at their institutional email address, [huangliyan@fjpsc.edu.cn](mailto:huangliyan@fjpsc.edu.cn). Use the subject line `SigVTA access request`.
 
 Approved requests receive a time-limited download link by email.
 
